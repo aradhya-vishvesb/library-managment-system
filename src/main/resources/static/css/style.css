@@ -1,0 +1,38 @@
+/* Futuristic neon theme shared by JSP pages and the React screen */
+:root{--bg:#05060f;--panel:rgba(18,22,48,.65);--line:rgba(0,240,255,.25);--cyan:#00f0ff;--pink:#ff2bd6;--text:#e6f1ff;--muted:#8a96c4;--red:#ff4d6d;--green:#3dffa8}
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;color:var(--text);font-family:'Rajdhani',system-ui,sans-serif;font-size:17px;
+  background:radial-gradient(ellipse at top,#121a4a 0%,var(--bg) 60%) fixed}
+body::before{content:"";position:fixed;inset:0;pointer-events:none;
+  background-image:linear-gradient(var(--line) 1px,transparent 1px),linear-gradient(90deg,var(--line) 1px,transparent 1px);
+  background-size:48px 48px;opacity:.12;mask-image:linear-gradient(to bottom,#000,transparent 80%)}
+h1,h2,.brand{font-family:'Orbitron',sans-serif;letter-spacing:.06em}
+h1{font-size:2.2rem;margin:0 0 1.5rem;background:linear-gradient(90deg,var(--cyan),var(--pink));-webkit-background-clip:text;background-clip:text;color:transparent}
+a{color:var(--cyan);text-decoration:none}
+.nav{display:flex;flex-wrap:wrap;gap:1.5rem;align-items:center;justify-content:space-between;padding:1rem 2rem;border-bottom:1px solid var(--line);backdrop-filter:blur(10px);background:rgba(5,6,15,.6);position:sticky;top:0;z-index:5}
+.brand{font-size:1.4rem;color:var(--cyan);text-shadow:0 0 12px var(--cyan)}
+.nav nav{display:flex;flex-wrap:wrap;gap:1.2rem}
+.nav nav a{color:var(--muted);text-transform:uppercase;font-weight:600;letter-spacing:.1em;font-size:.9rem}
+.nav nav a:hover,.nav nav a.active{color:var(--cyan);text-shadow:0 0 8px var(--cyan)}
+.container{max-width:1150px;margin:0 auto;padding:2.5rem 1.5rem 4rem}
+.panel{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:1.25rem;backdrop-filter:blur(12px);box-shadow:0 0 30px rgba(0,240,255,.06) inset}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:1rem;margin-bottom:2rem}
+.stat small{color:var(--muted);text-transform:uppercase;letter-spacing:.15em;font-size:.75rem}
+.stat b{display:block;font-family:'Orbitron';font-size:2.4rem;color:var(--cyan);text-shadow:0 0 14px var(--cyan)}
+.stat.danger b{color:var(--pink);text-shadow:0 0 14px var(--pink)}
+form.row{display:flex;flex-wrap:wrap;gap:.75rem;margin-bottom:1.5rem}
+input,select{flex:1 1 160px;background:rgba(5,6,15,.7);border:1px solid var(--line);border-radius:8px;padding:.65rem .8rem;color:var(--text);font:inherit}
+input:focus,select:focus{outline:none;border-color:var(--cyan);box-shadow:0 0 0 3px rgba(0,240,255,.2)}
+.btn{background:linear-gradient(90deg,var(--cyan),var(--pink));color:#05060f;border:0;border-radius:8px;padding:.65rem 1.3rem;font:700 .9rem 'Orbitron';letter-spacing:.08em;cursor:pointer;transition:.2s}
+.btn:hover{box-shadow:0 0 18px var(--cyan)}
+.btn.ghost{background:transparent;color:var(--cyan);border:1px solid var(--cyan);padding:.35rem .8rem;font-size:.75rem}
+.btn.danger{background:transparent;color:var(--red);border:1px solid var(--red);padding:.35rem .8rem;font-size:.75rem}
+table{width:100%;border-collapse:collapse}
+th{color:var(--muted);text-transform:uppercase;font-size:.75rem;letter-spacing:.15em;text-align:left;padding:.7rem;border-bottom:1px solid var(--line)}
+td{padding:.7rem;border-bottom:1px solid rgba(0,240,255,.08)}
+tr:hover td{background:rgba(0,240,255,.04)}
+.badge{padding:.2rem .6rem;border-radius:999px;font-size:.75rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;border:1px solid}
+.badge.issued{color:var(--cyan)}.badge.overdue{color:var(--pink)}.badge.returned{color:var(--muted)}
+.alert{padding:.8rem 1rem;border-radius:8px;margin-bottom:1rem;border:1px solid var(--green);color:var(--green)}
+.alert.err{border-color:var(--red);color:var(--red)}
+.hint{color:var(--muted);margin-top:-1rem;margin-bottom:1.5rem}
